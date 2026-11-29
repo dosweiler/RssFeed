@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-28T05:32:53.323Z</id>
+    <id>urn:2026-11-29T04:40:18.893Z</id>
     <title>osmos::feed</title>
-    <updated>2026-11-28T05:32:53.323Z</updated>
+    <updated>2026-11-29T04:40:18.893Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -26,9 +26,9 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-123 (critical): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-123.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-123.html"/>
+        <title type="html"><![CDATA[ALAS2KERNEL-5.10-2026-140 (critical): kernel]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-140.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-140.html"/>
         <updated>2026-11-27T19:22:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-99362, CVE-2026-99676]]></summary>
         <author>
@@ -36,9 +36,9 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.10-2026-140 (critical): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-140.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-140.html"/>
+        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-123 (critical): kernel]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-123.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-123.html"/>
         <updated>2026-11-27T19:22:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-99362, CVE-2026-99676]]></summary>
         <author>
@@ -211,16 +211,6 @@
         <link href="https://alas.aws.amazon.com/AL2/ALAS2LIBREOFFICE-2026-011.html"/>
         <updated>2026-11-19T16:04:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-63277]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2CORRETTO8-2026-028 (important): java-1.8.0-amazon-corretto]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html"/>
-        <updated>2026-11-19T16:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -401,6 +391,16 @@
         <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4145.html"/>
         <updated>2026-11-19T16:03:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-109908]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2CORRETTO8-2026-028 (important): java-1.8.0-amazon-corretto]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html"/>
+        <updated>2026-11-19T16:03:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -656,6 +656,16 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[ALAS2KERNEL-5.10-2026-139 (important): kernel]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-139.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-139.html"/>
+        <updated>2026-11-12T21:04:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-72434, CVE-2026-74406, CVE-2026-74672, CVE-2026-74739, CVE-2026-80855, CVE-2026-80856, CVE-2026-80861, CVE-2026-89441, CVE-2026-89480, CVE-2026-89539, CVE-2026-89544, CVE-2026-89552, CVE-2026-89640, CVE-2026-89680, CVE-2026-89685, CVE-2026-89707, CVE-2026-89744, CVE-2026-89763, CVE-2026-89848, CVE-2026-89859, CVE-2026-89860, CVE-2026-89930, CVE-2026-89932, CVE-2026-89987, CVE-2026-89988, CVE-2026-90002, CVE-2026-93231, CVE-2026-93239, CVE-2026-97529, CVE-2026-97532, CVE-2026-97536, CVE-2026-97537, CVE-2026-97564, CVE-2026-97616, CVE-2026-97619, CVE-2026-97901, CVE-2026-97925, CVE-2026-97939, CVE-2026-98056, CVE-2026-98169, CVE-2026-98170, CVE-2026-98171, CVE-2026-98375, CVE-2026-98377, CVE-2026-98386, CVE-2026-98450, CVE-2026-98451, CVE-2026-98453, CVE-2026-98490, CVE-2026-98507, …]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-121 (important): kernel]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-121.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-121.html"/>
@@ -671,16 +681,6 @@
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-122.html"/>
         <updated>2026-11-12T21:04:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-89912, CVE-2026-98715, CVE-2026-99284]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.10-2026-139 (important): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-139.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-139.html"/>
-        <updated>2026-11-12T21:04:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-72434, CVE-2026-74406, CVE-2026-74672, CVE-2026-74739, CVE-2026-80855, CVE-2026-80856, CVE-2026-80861, CVE-2026-89441, CVE-2026-89480, CVE-2026-89539, CVE-2026-89544, CVE-2026-89552, CVE-2026-89640, CVE-2026-89680, CVE-2026-89685, CVE-2026-89707, CVE-2026-89744, CVE-2026-89763, CVE-2026-89848, CVE-2026-89859, CVE-2026-89860, CVE-2026-89930, CVE-2026-89932, CVE-2026-89987, CVE-2026-89988, CVE-2026-90002, CVE-2026-93231, CVE-2026-93239, CVE-2026-97529, CVE-2026-97532, CVE-2026-97536, CVE-2026-97537, CVE-2026-97564, CVE-2026-97616, CVE-2026-97619, CVE-2026-97901, CVE-2026-97925, CVE-2026-97939, CVE-2026-98056, CVE-2026-98169, CVE-2026-98170, CVE-2026-98171, CVE-2026-98375, CVE-2026-98377, CVE-2026-98386, CVE-2026-98450, CVE-2026-98451, CVE-2026-98453, CVE-2026-98490, CVE-2026-98507, …]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -1469,16 +1469,6 @@ Added Mesh Uplink Roaming…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-120 (important): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-120.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-120.html"/>
-        <updated>2026-10-30T23:20:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-98432]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[ALAS2KERNEL-5.10-2026-137 (important): kernel]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-137.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-137.html"/>
@@ -1489,11 +1479,11 @@ Added Mesh Uplink Roaming…]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2CORRETTO8-2026-027 (important): java-1.8.0-amazon-corretto]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-027.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-027.html"/>
-        <updated>2026-10-30T23:19:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-114820]]></summary>
+        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-120 (important): kernel]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-120.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-120.html"/>
+        <updated>2026-10-30T23:20:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-98432]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -1729,6 +1719,16 @@ Added Mesh Uplink Roaming…]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[ALAS2CORRETTO8-2026-027 (important): java-1.8.0-amazon-corretto]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-027.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-027.html"/>
+        <updated>2026-10-30T23:19:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-114820]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-130 (medium): containerd]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-130.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-130.html"/>
@@ -1766,76 +1766,6 @@ Added Mesh Uplink Roaming…]]></summary>
         <summary type="html"><![CDATA[CVE-2026-13769]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FortiClientEMS 8.0.1]]></title>
-        <id>Thu, 29 Oct 2026 22:33:12 GMT</id>
-        <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
-        <updated>2026-10-29T22:33:12.000Z</updated>
-        <summary type="html"><![CDATA[FortiClientEMS 8.0.1 B0192 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
-        <author>
-            <name>Fortinet Firmware Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FortiPAM 1.9.3]]></title>
-        <id>Thu, 29 Oct 2026 22:04:40 GMT</id>
-        <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
-        <updated>2026-10-29T22:04:40.000Z</updated>
-        <summary type="html"><![CDATA[FortiPAM 1.9.3 B1767 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
-        <author>
-            <name>Fortinet Firmware Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FortiSOAR 8.0.1]]></title>
-        <id>Thu, 29 Oct 2026 21:13:39 GMT</id>
-        <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
-        <updated>2026-10-29T21:13:39.000Z</updated>
-        <summary type="html"><![CDATA[FortiSOAR 8.0.1 B6095 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
-        <author>
-            <name>Fortinet Firmware Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FortiSOAR 8.0.1]]></title>
-        <id>Thu, 29 Oct 2026 20:41:26 GMT</id>
-        <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
-        <updated>2026-10-29T20:41:26.000Z</updated>
-        <summary type="html"><![CDATA[FortiSOAR 8.0.1 B6095 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
-        <author>
-            <name>Fortinet Firmware Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FortiSOAR 8.0.1]]></title>
-        <id>Thu, 29 Oct 2026 20:24:30 GMT</id>
-        <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
-        <updated>2026-10-29T20:24:30.000Z</updated>
-        <summary type="html"><![CDATA[FortiSOAR 8.0.1 B6095 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
-        <author>
-            <name>Fortinet Firmware Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FortiClientLinux 8.0.1]]></title>
-        <id>Thu, 29 Oct 2026 19:27:06 GMT</id>
-        <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
-        <updated>2026-10-29T19:27:06.000Z</updated>
-        <summary type="html"><![CDATA[FortiClientLinux 8.0.1 B0101 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
-        <author>
-            <name>Fortinet Firmware Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FortiClientMac 8.0.1]]></title>
-        <id>Thu, 29 Oct 2026 18:02:55 GMT</id>
-        <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
-        <updated>2026-10-29T18:02:55.000Z</updated>
-        <summary type="html"><![CDATA[FortiClientMac 8.0.1 B0132 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
-        <author>
-            <name>Fortinet Firmware Updates</name>
         </author>
     </entry>
 </feed>
