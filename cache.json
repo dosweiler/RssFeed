@@ -6,8 +6,28 @@
       "siteUrl": "https://community.ui.com",
       "articles": [
         {
+          "id": "44e02c8d-6d31-4ea9-9e88-df0195a346c8",
+          "author": "UI-Team",
+          "description": "Improvements\n\nUpdated regulatory settings for Pakistan.\n\nImproved reliability of instant configuration changes.\n\nImproved stability.\n\n\nBugfixes\n\nFixed incorrect 5 GHz channel reporting on mesh access points after uplink channel changes.\n\nFixed access points failing to fall back to wireless meshing after the Ethernet data port was disabled.\n\nFixed channel width dropping to 20 MHz instead of 80 MHz after repeated DFS radar events.\n\nFixed WPA2/WPA3-Enterprise client connectivity issues when Fast Roaming and Dynamic VLANs were enabled.\n\nFixed regulatory settings not being applied correctly to disabled radios.\n\nFixed multicast traffic statistics occasionally showing zero.\n\nFixed missing multicast traffic percentages in airtime statistics.\n\n\nAdditional information\nUpdate your devices by changing the Device Firmware Release Channel in the UniFi Network application to Release Candidate.\n\nIf you wish to go back to the Official release after the upgrade, change the release channel back to Official.\n\nIf you encounter any issues with this release, please provide us with some details on your setup and include the below information:\n\nAP model(s)\n\nPrevious AP release version\n\nUniFi Network application version",
+          "link": "https://community.ui.com/releases/UniFi-Access-Point-for-U7-LR-8-0-78/44e02c8d-6d31-4ea9-9e88-df0195a346c8",
+          "publishedOn": "2026-12-02T05:47:16.000Z",
+          "wordCount": 8,
+          "title": "UniFi Access Point for U7-LR 8.0.78",
+          "imageUrl": "https://community.ui.com/images/og-image.png"
+        },
+        {
+          "id": "2e9b1243-f6ec-4287-ab47-5f6046d44e9e",
+          "author": "UI-Team",
+          "description": "Overview\nU6 is joining the same software feature track as U7. Going forward, U6 devices will receive the same applicable software features, improvements, and fixes, while hardware-specific capabilities remain dependent on the AP model.\nImprovements\n\nImproved stability.\n\n\nBugfixes\n\nFixed delayed WiFi reconnection for clients after power loss, including IoT devices.\n\nFixed mesh access points occasionally switching away from a working uplink.\n\nFixed U6 Mesh Pro not broadcasting WiFi when connected through its secondary Ethernet port.\n\n\nAdditional information\nINFO: U7-LR, U6-LR, U6+, U6-Lite models support will be added in upcoming releases.\n\n----\nUpdate your devices by changing the Device Firmware Release Channel in the UniFi Network application to Release Candidate.\n\nIf you wish to go back to the Official release after the upgrade, change the release channel back to Official.\n\n\nIf you encounter any issues with this release, please provide us with some details on your setup and include the below information:\n\nAP model(s)\n\nPrevious AP release version\n\nUniFi Network application version\n\nUniFi Console Support File (as private attachment)\n\nAP Support File (as private attachment)",
+          "link": "https://community.ui.com/releases/UniFi-Access-Point-and-Wireless-Bridge-8-8-16/2e9b1243-f6ec-4287-ab47-5f6046d44e9e",
+          "publishedOn": "2026-12-01T21:03:02.000Z",
+          "wordCount": 8,
+          "title": "UniFi Access Point & Wireless Bridge 8.8.16",
+          "imageUrl": "https://community.ui.com/images/og-image.png"
+        },
+        {
           "id": "10247e29-044d-48b2-9e83-e7c5fb17305a",
-          "author": "UI-Edmundas",
+          "author": "UI-Team",
           "description": "Overview\nThis release is promoted to Official/Stable release channel for these models:\n\n\nU7-Lite, U7-In-Wall, U7-Mesh, U7-Industrial, UDB-Switch, AirWire, U6-Mesh, U6-Mesh-Pro, U6-Enterprise-IW, U6-IW - November 12, 2026\n\nU7-Pro, U7-Pro-Max, U7-Pro-Wall, U7-Pro-XG, U7-Pro-XGS, U7-Pro-XG-Wall, U7-Outdoor, U7-Pro-Outdoor, E7, E7-Campus, E7-Audience - November 18, 2026\n\n\nU6 is joining the same software feature track as U7. Going forward, U6 devices will receive the same applicable software features, improvements, and fixes, while hardware-specific capabilities remain dependent on the AP model.\n\n\nNew Features:\nU7 access points now support mesh links using 5 GHz and 6 GHz Multi-Link Operation (MLO) STR.\n\n\n\n\n\nAdded Multicast Suppression for WiFi networks.\n\nImprovements\n\nAdded Mesh Uplink Roaming…",
           "link": "https://community.ui.com/releases/UniFi-Access-Point-and-Wireless-Bridge-8-8-14/10247e29-044d-48b2-9e83-e7c5fb17305a",
           "publishedOn": "2026-11-03T16:43:39.000Z",
@@ -333,16 +353,6 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html",
-          "author": null,
-          "description": "CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 262,
-          "title": "ALAS2CORRETTO8-2026-028 (important): java-1.8.0-amazon-corretto",
-          "imageUrl": null
-        },
-        {
           "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html",
           "author": null,
           "description": "CVE-2026-93599, CVE-2026-93657",
@@ -350,6 +360,16 @@
           "publishedOn": "2026-11-19T16:03:00.000Z",
           "wordCount": 411,
           "title": "ALAS2NITRO-ENCLAVES-2026-136 (important): aws-nitro-enclaves-cli",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html",
+          "author": null,
+          "description": "CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html",
+          "publishedOn": "2026-11-19T16:03:00.000Z",
+          "wordCount": 262,
+          "title": "ALAS2CORRETTO8-2026-028 (important): java-1.8.0-amazon-corretto",
           "imageUrl": null
         },
         {
@@ -1179,6 +1199,26 @@
       "feedUrl": "https://pub.kb.fortinet.com/rss/firmware.xml",
       "siteUrl": "http://support.fortinet.com/",
       "articles": [
+        {
+          "id": "Wed, 2 Dec 2026 19:02:17 GMT",
+          "author": null,
+          "description": "FortiClientMac 7.4.9 B2030 and release notes are available for download from the Support site : https://support.fortinet.com",
+          "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
+          "publishedOn": "2026-12-02T19:02:17.000Z",
+          "wordCount": 3898,
+          "title": "FortiClientMac 7.4.9",
+          "imageUrl": null
+        },
+        {
+          "id": "Wed, 2 Dec 2026 18:57:27 GMT",
+          "author": null,
+          "description": "FortiClientLinux 7.4.9 B1939 and release notes are available for download from the Support site : https://support.fortinet.com",
+          "link": "https://support.fortinet.com/EndUser/FirmwareImages.aspx",
+          "publishedOn": "2026-12-02T18:57:27.000Z",
+          "wordCount": 3898,
+          "title": "FortiClientLinux 7.4.9",
+          "imageUrl": null
+        },
         {
           "id": "Mon, 30 Nov 2026 19:37:54 GMT",
           "author": null,
