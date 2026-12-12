@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-11T12:51:16.446Z</id>
+    <id>urn:2026-12-12T12:59:21.907Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-11T12:51:16.446Z</updated>
+    <updated>2026-12-12T12:59:21.907Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[ALAS2-2026-4223 (important): httpd]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4223.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4223.html"/>
+        <updated>2026-12-11T18:46:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-106165, CVE-2026-121991, CVE-2026-128881, CVE-2026-130807, CVE-2026-130902, CVE-2026-135118, CVE-2026-136280, CVE-2026-137827, CVE-2026-137884, CVE-2026-138782, CVE-2026-138785, CVE-2026-140065, CVE-2026-141404, CVE-2026-58577]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[FortiExtender 7.6.7]]></title>
         <id>Thu, 10 Dec 2026 23:47:44 GMT</id>
@@ -236,11 +246,21 @@ UniFi Network application version]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-125 (important): kernel]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-125.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-125.html"/>
+        <updated>2026-12-10T01:22:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-142949, CVE-2026-142950, CVE-2026-142951, CVE-2026-143009, CVE-2026-143012, CVE-2026-143013, CVE-2026-143016, CVE-2026-143019, CVE-2026-143022, CVE-2026-143024, CVE-2026-143026, CVE-2026-143027, CVE-2026-143031, CVE-2026-143081, CVE-2026-143082, CVE-2026-143083, CVE-2026-143084, CVE-2026-143092, CVE-2026-143098, CVE-2026-143100, CVE-2026-143107, CVE-2026-143112, CVE-2026-143131, CVE-2026-143134, CVE-2026-143140, CVE-2026-143142, CVE-2026-143143, CVE-2026-143144, CVE-2026-143145, CVE-2026-143146, CVE-2026-143147, CVE-2026-143148, CVE-2026-143149, CVE-2026-143158, CVE-2026-143161, CVE-2026-143165, CVE-2026-143172, CVE-2026-143173, CVE-2026-143182, CVE-2026-143183, CVE-2026-143191, CVE-2026-143195, CVE-2026-143202, CVE-2026-143203, CVE-2026-143204, CVE-2026-143205, CVE-2026-143211, CVE-2026-143218, CVE-2026-143219, CVE-2026-143221, CVE-2026-143252, CVE-2026-143253, CVE-2026-143254, CVE-2026-143256, CVE-2026-143257, CVE-2026-143263, CVE-2026-143264, CVE-2026-143265, CVE-2026-143266, CVE-2026-143277, CVE-2026-143350, CVE-2026-143352, CVE-2026-143356, CVE-2026-143357, CVE-2026-143359, CVE-2026-143360, CVE-2026-143373, CVE-2026-143374, CVE-2026-143375, CVE-2026-143379, CVE-2026-143394, CVE-2026-143398, CVE-2026-143399, CVE-2026-143466, CVE-2026-143532, CVE-2026-90237, CVE-2026-99665]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[ALAS2KERNEL-5.4-2026-141 (important): kernel]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html"/>
         <updated>2026-12-10T01:22:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-139281, CVE-2026-143532]]></summary>
+        <summary type="html"><![CDATA[CVE-2026-139281, CVE-2026-143204, CVE-2026-143466, CVE-2026-143532]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -251,16 +271,6 @@ UniFi Network application version]]></summary>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-142.html"/>
         <updated>2026-12-10T01:22:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-100018, CVE-2026-100024, CVE-2026-100026, CVE-2026-100041, CVE-2026-100046, CVE-2026-100047, CVE-2026-100050, CVE-2026-100051, CVE-2026-100052, CVE-2026-100058, CVE-2026-100064, CVE-2026-100065, CVE-2026-100090, CVE-2026-138813, CVE-2026-138816, CVE-2026-138819, CVE-2026-138831, CVE-2026-138834, CVE-2026-138835, CVE-2026-138836, CVE-2026-138837, CVE-2026-138838, CVE-2026-138851, CVE-2026-138853, CVE-2026-138854, CVE-2026-138855, CVE-2026-138861, CVE-2026-138871, CVE-2026-138872, CVE-2026-138874, CVE-2026-138875, CVE-2026-138876, CVE-2026-138879, CVE-2026-138880, CVE-2026-138893, CVE-2026-138894, CVE-2026-138936, CVE-2026-138976, CVE-2026-138978, CVE-2026-138983, CVE-2026-138991, CVE-2026-138992, CVE-2026-139005, CVE-2026-139006, CVE-2026-139011, CVE-2026-139019, CVE-2026-139020, C…]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-125 (important): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-125.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-125.html"/>
-        <updated>2026-12-10T01:22:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-142949, CVE-2026-143009, CVE-2026-143012, CVE-2026-143013, CVE-2026-143016, CVE-2026-143022, CVE-2026-143024, CVE-2026-143027, CVE-2026-143031, CVE-2026-143081, CVE-2026-143082, CVE-2026-143083, CVE-2026-143084, CVE-2026-143092, CVE-2026-143098, CVE-2026-143100, CVE-2026-143107, CVE-2026-143112, CVE-2026-143131, CVE-2026-143140, CVE-2026-143142, CVE-2026-143143, CVE-2026-143144, CVE-2026-143145, CVE-2026-143146, CVE-2026-143147, CVE-2026-143148, CVE-2026-143149, CVE-2026-143158, CVE-2026-143161, CVE-2026-143165, CVE-2026-143172, CVE-2026-143183, CVE-2026-143191, CVE-2026-143195, CVE-2026-143202, CVE-2026-143204, CVE-2026-143205, CVE-2026-143211, CVE-2026-143218, CVE-2026-143219, CVE-2026-143221, CVE-2026-143252, CVE-2026-143253, CVE-2026-143254, CVE-2026-143256, CVE-2026-143263, CVE-2026-143265, CVE-2026-143266, CVE-2026-143277, CVE-2026-143350, CVE-2026-143352, CVE-2026-143356, CVE-2026-143360, CVE-2026-143373, CVE-2026-143374, CVE-2026-143379, CVE-2026-143394, CVE-2026-143398, CVE-2026-143399, CVE-2026-143532, CVE-2026-90237, CVE-2026-99665]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -301,6 +311,26 @@ UniFi Network application version]]></summary>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-169.html"/>
         <updated>2026-12-08T21:03:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-135844, CVE-2026-61801, CVE-2026-78661, CVE-2026-78663, CVE-2026-97045]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-137 (medium): containerd]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html"/>
+        <updated>2026-12-08T21:03:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-128085, CVE-2026-128086, CVE-2026-135844]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-138 (important): runc]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html"/>
+        <updated>2026-12-08T21:03:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-119101, CVE-2026-135844]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -421,26 +451,6 @@ UniFi Network application version]]></summary>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4213.html"/>
         <updated>2026-12-08T21:03:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-143951, CVE-2026-143952]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-137 (medium): containerd]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html"/>
-        <updated>2026-12-08T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-128085, CVE-2026-128086, CVE-2026-135844]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-138 (important): runc]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html"/>
-        <updated>2026-12-08T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-119101, CVE-2026-135844]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -584,21 +594,21 @@ UniFi Network application version]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.10-2026-141 (important): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-141.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-141.html"/>
-        <updated>2026-12-04T14:36:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-100080, CVE-2026-100081, CVE-2026-143262, CVE-2026-143276, CVE-2026-89675, CVE-2026-89676, CVE-2026-90037, CVE-2026-99218, CVE-2026-99304, CVE-2026-99310, CVE-2026-99357, CVE-2026-99358, CVE-2026-99366, CVE-2026-99371, CVE-2026-99835]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-124 (important): kernel]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-124.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-124.html"/>
         <updated>2026-12-04T14:36:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2025-40158, CVE-2026-100018, CVE-2026-100019, CVE-2026-100026, CVE-2026-100041, CVE-2026-100046, CVE-2026-100047, CVE-2026-100050, CVE-2026-100051, CVE-2026-100052, CVE-2026-100058, CVE-2026-100064, CVE-2026-100065, CVE-2026-100066, CVE-2026-100080, CVE-2026-100081, CVE-2026-138817, CVE-2026-138819, CVE-2026-138831, CVE-2026-138835, CVE-2026-138836, CVE-2026-138837, CVE-2026-138847, CVE-2026-138851, CVE-2026-138853, CVE-2026-138854, CVE-2026-138861, CVE-2026-138867, CVE-2026-138872, CVE-2026-138874, CVE-2026-138875, CVE-2026-138876, CVE-2026-138879, CVE-2026-138880, CVE-2026-138894, CVE-2026-138947, CVE-2026-138976, CVE-2026-138991, CVE-2026-138996, CVE-2026-138997, CVE-2026-139005, CVE-2026-139006, CVE-2026-139011, CVE-2026-139019, CVE-2026-139061, CVE-2026-139064, CVE-2026-139065, CV…]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2KERNEL-5.10-2026-141 (important): kernel]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-141.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-141.html"/>
+        <updated>2026-12-04T14:36:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-100080, CVE-2026-100081, CVE-2026-143262, CVE-2026-143276, CVE-2026-89675, CVE-2026-89676, CVE-2026-90037, CVE-2026-99218, CVE-2026-99304, CVE-2026-99310, CVE-2026-99357, CVE-2026-99358, CVE-2026-99366, CVE-2026-99371, CVE-2026-99835]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -1357,6 +1367,16 @@ AP Support File (as private attachment)]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-123 (critical): kernel]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-123.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-123.html"/>
+        <updated>2026-11-27T19:22:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-123007, CVE-2026-143534, CVE-2026-99362, CVE-2026-99676]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[ALAS2KERNEL-5.4-2026-139 (critical): kernel]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-139.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-139.html"/>
@@ -1370,16 +1390,6 @@ AP Support File (as private attachment)]]></summary>
         <title type="html"><![CDATA[ALAS2KERNEL-5.10-2026-140 (critical): kernel]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-140.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-140.html"/>
-        <updated>2026-11-27T19:22:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-123007, CVE-2026-143534, CVE-2026-99362, CVE-2026-99676]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-123 (critical): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-123.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-123.html"/>
         <updated>2026-11-27T19:22:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-123007, CVE-2026-143534, CVE-2026-99362, CVE-2026-99676]]></summary>
         <author>
@@ -1552,6 +1562,26 @@ AP Support File (as private attachment)]]></summary>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2LIBREOFFICE-2026-011.html"/>
         <updated>2026-11-19T16:04:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-104920, CVE-2026-63277]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-136 (important): aws-nitro-enclaves-cli]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html"/>
+        <updated>2026-11-19T16:03:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-15957, CVE-2026-93599, CVE-2026-93657]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2CORRETTO8-2026-028 (important): java-1.8.0-amazon-corretto]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html"/>
+        <updated>2026-11-19T16:03:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -1737,26 +1767,6 @@ AP Support File (as private attachment)]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2CORRETTO8-2026-028 (important): java-1.8.0-amazon-corretto]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html"/>
-        <updated>2026-11-19T16:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-136 (important): aws-nitro-enclaves-cli]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html"/>
-        <updated>2026-11-19T16:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-15957, CVE-2026-93599, CVE-2026-93657]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[ALAS2NGINX1-2026-018 (important): nginx]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2NGINX1-2026-018.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2NGINX1-2026-018.html"/>
@@ -1832,6 +1842,26 @@ AP Support File (as private attachment)]]></summary>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-138.html"/>
         <updated>2026-11-17T23:09:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-99288]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-134 (important): docker]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-134.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-134.html"/>
+        <updated>2026-11-17T23:08:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-116591, CVE-2026-121520, CVE-2026-61711, CVE-2026-61712, CVE-2026-75593]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-135 (important): containerd]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-135.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-135.html"/>
+        <updated>2026-11-17T23:08:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-116585, CVE-2026-116586, CVE-2026-116587, CVE-2026-116591, CVE-2026-78661, CVE-2026-97045]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -1947,26 +1977,6 @@ AP Support File (as private attachment)]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-134 (important): docker]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-134.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-134.html"/>
-        <updated>2026-11-17T23:08:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-116591, CVE-2026-121520, CVE-2026-61711, CVE-2026-61712, CVE-2026-75593]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-135 (important): containerd]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-135.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-135.html"/>
-        <updated>2026-11-17T23:08:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-116585, CVE-2026-116586, CVE-2026-116587, CVE-2026-116591, CVE-2026-78661, CVE-2026-97045]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[FortiVoice 8.0.2]]></title>
         <id>Mon, 16 Nov 2026 18:57:33 GMT</id>
         <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
@@ -1994,306 +2004,6 @@ AP Support File (as private attachment)]]></summary>
         <summary type="html"><![CDATA[FortiDDoS 5.7.5 B0468 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
         <author>
             <name>Fortinet Firmware Updates</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.10-2026-139 (important): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-139.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-139.html"/>
-        <updated>2026-11-12T21:04:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-72434, CVE-2026-74406, CVE-2026-74672, CVE-2026-74739, CVE-2026-80855, CVE-2026-80856, CVE-2026-80861, CVE-2026-89441, CVE-2026-89480, CVE-2026-89539, CVE-2026-89544, CVE-2026-89552, CVE-2026-89640, CVE-2026-89680, CVE-2026-89685, CVE-2026-89707, CVE-2026-89744, CVE-2026-89763, CVE-2026-89848, CVE-2026-89859, CVE-2026-89860, CVE-2026-89930, CVE-2026-89932, CVE-2026-89987, CVE-2026-89988, CVE-2026-90002, CVE-2026-93231, CVE-2026-93239, CVE-2026-97529, CVE-2026-97532, CVE-2026-97536, CVE-2026-97537, CVE-2026-97564, CVE-2026-97616, CVE-2026-97619, CVE-2026-97901, CVE-2026-97925, CVE-2026-97939, CVE-2026-98056, CVE-2026-98169, CVE-2026-98170, CVE-2026-98171, CVE-2026-98375, CVE-2026-98377, CVE-2026-98386, CVE-2026-98450, CVE-2026-98451, CVE-2026-98453, CVE-2026-98490, CVE-2026-98507, …]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-122 (important): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-122.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-122.html"/>
-        <updated>2026-11-12T21:04:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-89912, CVE-2026-98715, CVE-2026-99284, CVE-2026-99425]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2KERNEL-5.15-2026-121 (important): kernel]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-121.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-121.html"/>
-        <updated>2026-11-12T21:04:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-31419, CVE-2026-64015, CVE-2026-74406, CVE-2026-74672, CVE-2026-74739, CVE-2026-80861, CVE-2026-89481, CVE-2026-89539, CVE-2026-89544, CVE-2026-89552, CVE-2026-89633, CVE-2026-89640, CVE-2026-89652, CVE-2026-89680, CVE-2026-89685, CVE-2026-89702, CVE-2026-89707, CVE-2026-89744, CVE-2026-89763, CVE-2026-89987, CVE-2026-89988, CVE-2026-90002, CVE-2026-93231, CVE-2026-93239, CVE-2026-97555, CVE-2026-97556, CVE-2026-97557, CVE-2026-97558, CVE-2026-97564, CVE-2026-97616, CVE-2026-97619, CVE-2026-97901, CVE-2026-97925, CVE-2026-97939, CVE-2026-98169, CVE-2026-98170, CVE-2026-98171, CVE-2026-98245, CVE-2026-98375, CVE-2026-98377, CVE-2026-98450, CVE-2026-98451, CVE-2026-98453, CVE-2026-98454, CVE-2026-98484, CVE-2026-98490, CVE-2026-98507, CVE-2026-98568, CVE-2026-98655, CVE-2026-98681, …]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2FIREFOX-2026-069 (important): firefox]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2FIREFOX-2026-069.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2FIREFOX-2026-069.html"/>
-        <updated>2026-11-12T21:04:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-117860, CVE-2026-117861, CVE-2026-117862, CVE-2026-117863, CVE-2026-117864, CVE-2026-117865, CVE-2026-117866, CVE-2026-117867, CVE-2026-117868, CVE-2026-117869, CVE-2026-117870, CVE-2026-117871, CVE-2026-117872, CVE-2026-117873, CVE-2026-117874, CVE-2026-117875, CVE-2026-117876, CVE-2026-117877, CVE-2026-117878, CVE-2026-117879, CVE-2026-117880, CVE-2026-117881, CVE-2026-117882, CVE-2026-117883, CVE-2026-117884, CVE-2026-117885, CVE-2026-117886, CVE-2026-117887, CVE-2026-117888, CVE-2026-117889, CVE-2026-117890, CVE-2026-117891, CVE-2026-117892, CVE-2026-117893, CVE-2026-117894, CVE-2026-117895, CVE-2026-117896, CVE-2026-117897, CVE-2026-117898, CVE-2026-117899, CVE-2026-117900, CVE-2026-117901, CVE-2026-117902, CVE-2026-117903, CVE-2026-117904, CVE-2026-117905, CVE-2026-117906, C…]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2MOCK2-2026-005 (important): compat-rpm-411]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2MOCK2-2026-005.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2MOCK2-2026-005.html"/>
-        <updated>2026-11-12T21:04:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-95521]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2MOCK2-2026-006 (important): rpm]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2MOCK2-2026-006.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2MOCK2-2026-006.html"/>
-        <updated>2026-11-12T21:04:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-95520, CVE-2026-95521]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4106 (important): libgsf]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4106.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4106.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-116124]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4095 (important): perl-MIME-tools]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4095.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4095.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-116267, CVE-2026-116268, CVE-2026-116269, CVE-2026-116270, CVE-2026-116271, CVE-2026-116273]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4116 (medium): python-botocore]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4116.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4116.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-113470]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4112 (important): libimobiledevice]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4112.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4112.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-116258]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4114 (critical): httpd]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4114.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4114.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-106023, CVE-2026-109163, CVE-2026-119618]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4105 (important): thunderbird]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4105.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4105.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-117860, CVE-2026-117861, CVE-2026-117862, CVE-2026-117863, CVE-2026-117864, CVE-2026-117865, CVE-2026-117866, CVE-2026-117867, CVE-2026-117868, CVE-2026-117869, CVE-2026-117870, CVE-2026-117871, CVE-2026-117872, CVE-2026-117873, CVE-2026-117874, CVE-2026-117875, CVE-2026-117876, CVE-2026-117877, CVE-2026-117878, CVE-2026-117879, CVE-2026-117880, CVE-2026-117881, CVE-2026-117882, CVE-2026-117883, CVE-2026-117884, CVE-2026-117885, CVE-2026-117886, CVE-2026-117887, CVE-2026-117888, CVE-2026-117889, CVE-2026-117890, CVE-2026-117891, CVE-2026-117892, CVE-2026-117893, CVE-2026-117894, CVE-2026-117895, CVE-2026-117896, CVE-2026-117897, CVE-2026-117898, CVE-2026-117899, CVE-2026-117900, CVE-2026-117901, CVE-2026-117902, CVE-2026-117903, CVE-2026-117904, CVE-2026-117905, CVE-2026-117906, C…]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4103 (important): postgresql-odbc]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4103.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4103.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-120057, CVE-2026-120059, CVE-2026-120065]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4097 (important): rpm]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4097.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4097.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-95521]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4099 (important): curl]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4099.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4099.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-87865]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4096 (medium): gstreamer1-plugins-bad-free]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4096.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4096.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-121259]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4094 (important): gstreamer1-plugins-bad-free]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4094.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4094.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-119727, CVE-2026-119728, CVE-2026-119729]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4111 (medium): sqlite]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4111.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4111.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-119375, CVE-2026-119376, CVE-2026-119378]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4104 (important): python-pyasn1]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4104.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4104.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-119195, CVE-2026-119196, CVE-2026-119197]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4113 (important): xfsprogs]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4113.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4113.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-108472]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4102 (important): qemu]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4102.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4102.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-101291, CVE-2026-111819, CVE-2026-120830, CVE-2026-120831, CVE-2026-18204, CVE-2026-18410, CVE-2026-18609, CVE-2026-97889]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4109 (important): git]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4109.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4109.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-105437, CVE-2026-111760, CVE-2026-113408, CVE-2026-114466, CVE-2026-114467, CVE-2026-114469]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4092 (medium): gstreamer-plugins-base]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4092.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4092.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-119842]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4115 (important): fltk]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4115.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4115.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-116723, CVE-2026-116724]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4093 (medium): gstreamer1-plugins-base]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4093.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4093.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-119842]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4108 (important): xorg-x11-server]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4108.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4108.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-109091, CVE-2026-109092, CVE-2026-109093, CVE-2026-109095, CVE-2026-109096, CVE-2026-109903]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4098 (important): jackson]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4098.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4098.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2025-52999, CVE-2026-95155]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4101 (medium): amazon-ssm-agent]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4101.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4101.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-78661, CVE-2026-97045]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4107 (important): python-pillow]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4107.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4107.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-112902]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2-2026-4100 (medium): gdk-pixbuf2]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4100.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4100.html"/>
-        <updated>2026-11-12T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-81893]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
         </author>
     </entry>
 </feed>
