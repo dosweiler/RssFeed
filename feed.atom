@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-16T10:36:39.490Z</id>
+    <id>urn:2026-12-17T03:56:07.002Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-16T10:36:39.490Z</updated>
+    <updated>2026-12-17T03:56:07.002Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[FortiVoice 7.4.3]]></title>
+        <id>Wed, 16 Dec 2026 17:54:34 GMT</id>
+        <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
+        <updated>2026-12-16T17:54:34.000Z</updated>
+        <summary type="html"><![CDATA[FortiVoice 7.4.3 B0726 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
+        <author>
+            <name>Fortinet Firmware Updates</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FortiVoice 7.2.6]]></title>
+        <id>Wed, 16 Dec 2026 17:45:59 GMT</id>
+        <link href="https://support.fortinet.com/EndUser/FirmwareImages.aspx"/>
+        <updated>2026-12-16T17:45:59.000Z</updated>
+        <summary type="html"><![CDATA[FortiVoice 7.2.6 B0533 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
+        <author>
+            <name>Fortinet Firmware Updates</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[FortiSandbox 5.2.3]]></title>
         <id>Tue, 15 Dec 2026 22:24:09 GMT</id>
@@ -63,6 +83,16 @@
         <summary type="html"><![CDATA[FortiAnalyzer-BigData 7.6.3 B1470 and release notes are available for download from the Support site : https://support.fortinet.com]]></summary>
         <author>
             <name>Fortinet Firmware Updates</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-139 (medium): aws-nitro-enclaves-cli]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html"/>
+        <updated>2026-12-15T19:46:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-70622]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
         </author>
     </entry>
     <entry>
@@ -140,16 +170,6 @@
         <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4231.html"/>
         <updated>2026-12-15T19:46:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-116307, CVE-2026-116309, CVE-2026-116316, CVE-2026-116323, CVE-2026-116330, CVE-2026-116331, CVE-2026-116332, CVE-2026-18447]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-139 (medium): aws-nitro-enclaves-cli]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html"/>
-        <updated>2026-12-15T19:46:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-70622]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -480,19 +500,9 @@ UniFi Network application version]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2DOCKER-2026-167 (important): runc]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-167.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-167.html"/>
-        <updated>2026-12-08T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-119101, CVE-2026-135844]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2DOCKER-2026-168 (medium): containerd]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-168.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-168.html"/>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-137 (medium): containerd]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html"/>
         <updated>2026-12-08T21:03:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-128085, CVE-2026-128086, CVE-2026-135844]]></summary>
         <author>
@@ -500,11 +510,11 @@ UniFi Network application version]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2DOCKER-2026-169 (medium): runfinch-finch]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-169.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-169.html"/>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-138 (important): runc]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html"/>
         <updated>2026-12-08T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-135844, CVE-2026-61801, CVE-2026-78661, CVE-2026-78663, CVE-2026-97045]]></summary>
+        <summary type="html"><![CDATA[CVE-2026-119101, CVE-2026-135844]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -630,9 +640,19 @@ UniFi Network application version]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-137 (medium): containerd]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html"/>
+        <title type="html"><![CDATA[ALAS2DOCKER-2026-167 (important): runc]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-167.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-167.html"/>
+        <updated>2026-12-08T21:03:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-119101, CVE-2026-135844]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2DOCKER-2026-168 (medium): containerd]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-168.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-168.html"/>
         <updated>2026-12-08T21:03:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-128085, CVE-2026-128086, CVE-2026-135844]]></summary>
         <author>
@@ -640,11 +660,11 @@ UniFi Network application version]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-138 (important): runc]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html"/>
+        <title type="html"><![CDATA[ALAS2DOCKER-2026-169 (medium): runfinch-finch]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-169.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2DOCKER-2026-169.html"/>
         <updated>2026-12-08T21:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-119101, CVE-2026-135844]]></summary>
+        <summary type="html"><![CDATA[CVE-2026-135844, CVE-2026-61801, CVE-2026-78661, CVE-2026-78663, CVE-2026-97045]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -1761,6 +1781,26 @@ AP Support File (as private attachment)]]></summary>
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[ALAS2CORRETTO8-2026-028 (important): java-1.8.0-amazon-corretto]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html"/>
+        <updated>2026-11-19T16:03:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-136 (important): aws-nitro-enclaves-cli]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html"/>
+        <updated>2026-11-19T16:03:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-15957, CVE-2026-93599, CVE-2026-93657]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[ALAS2-2026-4142 (important): java-11-amazon-corretto]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2-2026-4142.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4142.html"/>
@@ -1941,26 +1981,6 @@ AP Support File (as private attachment)]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-136 (important): aws-nitro-enclaves-cli]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html"/>
-        <updated>2026-11-19T16:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-15957, CVE-2026-93599, CVE-2026-93657]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2CORRETTO8-2026-028 (important): java-1.8.0-amazon-corretto]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html"/>
-        <updated>2026-11-19T16:03:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[ALAS2NGINX1-2026-018 (important): nginx]]></title>
         <id>https://alas.aws.amazon.com/AL2/ALAS2NGINX1-2026-018.html</id>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2NGINX1-2026-018.html"/>
@@ -2036,6 +2056,26 @@ AP Support File (as private attachment)]]></summary>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-138.html"/>
         <updated>2026-11-17T23:09:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-99288]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-134 (important): docker]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-134.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-134.html"/>
+        <updated>2026-11-17T23:08:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-116591, CVE-2026-121520, CVE-2026-61711, CVE-2026-61712, CVE-2026-75593]]></summary>
+        <author>
+            <name>Amazon Linux AMI Security Bulletins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-135 (important): containerd]]></title>
+        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-135.html</id>
+        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-135.html"/>
+        <updated>2026-11-17T23:08:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2026-116585, CVE-2026-116586, CVE-2026-116587, CVE-2026-116591, CVE-2026-78661, CVE-2026-97045]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
@@ -2146,26 +2186,6 @@ AP Support File (as private attachment)]]></summary>
         <link href="https://alas.aws.amazon.com/AL2/ALAS2-2026-4121.html"/>
         <updated>2026-11-17T23:08:00.000Z</updated>
         <summary type="html"><![CDATA[CVE-2026-119741]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-134 (important): docker]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-134.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-134.html"/>
-        <updated>2026-11-17T23:08:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-116591, CVE-2026-121520, CVE-2026-61711, CVE-2026-61712, CVE-2026-75593]]></summary>
-        <author>
-            <name>Amazon Linux AMI Security Bulletins</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ALAS2NITRO-ENCLAVES-2026-135 (important): containerd]]></title>
-        <id>https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-135.html</id>
-        <link href="https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-135.html"/>
-        <updated>2026-11-17T23:08:00.000Z</updated>
-        <summary type="html"><![CDATA[CVE-2026-116585, CVE-2026-116586, CVE-2026-116587, CVE-2026-116591, CVE-2026-78661, CVE-2026-97045]]></summary>
         <author>
             <name>Amazon Linux AMI Security Bulletins</name>
         </author>
