@@ -183,6 +183,16 @@
           "imageUrl": null
         },
         {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-140.html",
+          "author": null,
+          "description": "CVE-2026-123570, CVE-2026-123608",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-140.html",
+          "publishedOn": "2026-12-17T15:26:00.000Z",
+          "wordCount": 327,
+          "title": "ALAS2NITRO-ENCLAVES-2026-140 (important): aws-nitro-enclaves-cli",
+          "imageUrl": null
+        },
+        {
           "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4232.html",
           "author": null,
           "description": "CVE-2026-144965",
@@ -233,13 +243,13 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-140.html",
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html",
           "author": null,
-          "description": "CVE-2026-123570, CVE-2026-123608",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-140.html",
-          "publishedOn": "2026-12-17T15:26:00.000Z",
-          "wordCount": 327,
-          "title": "ALAS2NITRO-ENCLAVES-2026-140 (important): aws-nitro-enclaves-cli",
+          "description": "CVE-2026-70622",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html",
+          "publishedOn": "2026-12-15T19:46:00.000Z",
+          "wordCount": 290,
+          "title": "ALAS2NITRO-ENCLAVES-2026-139 (medium): aws-nitro-enclaves-cli",
           "imageUrl": null
         },
         {
@@ -323,16 +333,6 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html",
-          "author": null,
-          "description": "CVE-2026-70622",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html",
-          "publishedOn": "2026-12-15T19:46:00.000Z",
-          "wordCount": 290,
-          "title": "ALAS2NITRO-ENCLAVES-2026-139 (medium): aws-nitro-enclaves-cli",
-          "imageUrl": null
-        },
-        {
           "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4223.html",
           "author": null,
           "description": "CVE-2026-106165, CVE-2026-121991, CVE-2026-128881, CVE-2026-130807, CVE-2026-130902, CVE-2026-135118, CVE-2026-136280, CVE-2026-137827, CVE-2026-137884, CVE-2026-138782, CVE-2026-138785, CVE-2026-140065, CVE-2026-141404, CVE-2026-58577",
@@ -390,6 +390,26 @@
           "publishedOn": "2026-12-10T01:24:00.000Z",
           "wordCount": 281,
           "title": "ALAS2UNBOUND-1.17-2026-013 (important): unbound",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-161.html",
+          "author": null,
+          "description": "CVE-2026-128085, CVE-2026-128086, CVE-2026-135844",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-161.html",
+          "publishedOn": "2026-12-10T01:22:00.000Z",
+          "wordCount": 483,
+          "title": "ALAS2ECS-2026-161 (medium): containerd",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-162.html",
+          "author": null,
+          "description": "CVE-2026-119101, CVE-2026-135844",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-162.html",
+          "publishedOn": "2026-12-10T01:22:00.000Z",
+          "wordCount": 413,
+          "title": "ALAS2ECS-2026-162 (important): runc",
           "imageUrl": null
         },
         {
@@ -453,16 +473,6 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html",
-          "author": null,
-          "description": "CVE-2026-139281, CVE-2026-143204, CVE-2026-143466, CVE-2026-143532",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html",
-          "publishedOn": "2026-12-10T01:22:00.000Z",
-          "wordCount": 415,
-          "title": "ALAS2KERNEL-5.4-2026-141 (important): kernel",
-          "imageUrl": null
-        },
-        {
           "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-142.html",
           "author": null,
           "description": "CVE-2026-100018, CVE-2026-100024, CVE-2026-100026, CVE-2026-100041, CVE-2026-100046, CVE-2026-100047, CVE-2026-100050, CVE-2026-100051, CVE-2026-100052, CVE-2026-100058, CVE-2026-100064, CVE-2026-100065, CVE-2026-100090, CVE-2026-138813, CVE-2026-138816, CVE-2026-138819, CVE-2026-138831, CVE-2026-138834, CVE-2026-138835, CVE-2026-138836, CVE-2026-138837, CVE-2026-138838, CVE-2026-138851, CVE-2026-138853, CVE-2026-138854, CVE-2026-138855, CVE-2026-138861, CVE-2026-138871, CVE-2026-138872, CVE-2026-138874, CVE-2026-138875, CVE-2026-138876, CVE-2026-138879, CVE-2026-138880, CVE-2026-138893, CVE-2026-138894, CVE-2026-138936, CVE-2026-138976, CVE-2026-138978, CVE-2026-138983, CVE-2026-138991, CVE-2026-138992, CVE-2026-139005, CVE-2026-139006, CVE-2026-139011, CVE-2026-139019, CVE-2026-139020, C…",
@@ -473,23 +483,13 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-161.html",
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html",
           "author": null,
-          "description": "CVE-2026-128085, CVE-2026-128086, CVE-2026-135844",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-161.html",
+          "description": "CVE-2026-139281, CVE-2026-143204, CVE-2026-143466, CVE-2026-143532",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html",
           "publishedOn": "2026-12-10T01:22:00.000Z",
-          "wordCount": 483,
-          "title": "ALAS2ECS-2026-161 (medium): containerd",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-162.html",
-          "author": null,
-          "description": "CVE-2026-119101, CVE-2026-135844",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-162.html",
-          "publishedOn": "2026-12-10T01:22:00.000Z",
-          "wordCount": 413,
-          "title": "ALAS2ECS-2026-162 (important): runc",
+          "wordCount": 415,
+          "title": "ALAS2KERNEL-5.4-2026-141 (important): kernel",
           "imageUrl": null
         },
         {
@@ -510,6 +510,26 @@
           "publishedOn": "2026-12-08T21:04:00.000Z",
           "wordCount": 290,
           "title": "ALAS2KERNEL-5.4-2026-140 (important): kernel",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html",
+          "author": null,
+          "description": "CVE-2026-128085, CVE-2026-128086, CVE-2026-135844",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html",
+          "publishedOn": "2026-12-08T21:03:00.000Z",
+          "wordCount": 483,
+          "title": "ALAS2NITRO-ENCLAVES-2026-137 (medium): containerd",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html",
+          "author": null,
+          "description": "CVE-2026-119101, CVE-2026-135844",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html",
+          "publishedOn": "2026-12-08T21:03:00.000Z",
+          "wordCount": 413,
+          "title": "ALAS2NITRO-ENCLAVES-2026-138 (important): runc",
           "imageUrl": null
         },
         {
@@ -663,26 +683,6 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html",
-          "author": null,
-          "description": "CVE-2026-128085, CVE-2026-128086, CVE-2026-135844",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html",
-          "publishedOn": "2026-12-08T21:03:00.000Z",
-          "wordCount": 483,
-          "title": "ALAS2NITRO-ENCLAVES-2026-137 (medium): containerd",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html",
-          "author": null,
-          "description": "CVE-2026-119101, CVE-2026-135844",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html",
-          "publishedOn": "2026-12-08T21:03:00.000Z",
-          "wordCount": 413,
-          "title": "ALAS2NITRO-ENCLAVES-2026-138 (important): runc",
-          "imageUrl": null
-        },
-        {
           "id": "https://alas.aws.amazon.com/AL2/ALAS2TOMCAT9-2026-031.html",
           "author": null,
           "description": "CVE-2026-106012, CVE-2026-116561, CVE-2026-116600, CVE-2026-116830, CVE-2026-117517, CVE-2026-118028, CVE-2026-118233, CVE-2026-118436, CVE-2026-121649, CVE-2026-95517",
@@ -703,16 +703,6 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-141.html",
-          "author": null,
-          "description": "CVE-2026-100080, CVE-2026-100081, CVE-2026-143262, CVE-2026-143276, CVE-2026-89675, CVE-2026-89676, CVE-2026-90037, CVE-2026-99218, CVE-2026-99304, CVE-2026-99310, CVE-2026-99357, CVE-2026-99358, CVE-2026-99366, CVE-2026-99371, CVE-2026-99835",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-141.html",
-          "publishedOn": "2026-12-04T14:36:00.000Z",
-          "wordCount": 589,
-          "title": "ALAS2KERNEL-5.10-2026-141 (important): kernel",
-          "imageUrl": null
-        },
-        {
           "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-159.html",
           "author": null,
           "description": "CVE-2026-121520, CVE-2026-61711, CVE-2026-61712, CVE-2026-75593",
@@ -730,6 +720,16 @@
           "publishedOn": "2026-12-04T14:36:00.000Z",
           "wordCount": 654,
           "title": "ALAS2ECS-2026-160 (important): containerd",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-141.html",
+          "author": null,
+          "description": "CVE-2026-100080, CVE-2026-100081, CVE-2026-143262, CVE-2026-143276, CVE-2026-89675, CVE-2026-89676, CVE-2026-90037, CVE-2026-99218, CVE-2026-99304, CVE-2026-99310, CVE-2026-99357, CVE-2026-99358, CVE-2026-99366, CVE-2026-99371, CVE-2026-99835",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-141.html",
+          "publishedOn": "2026-12-04T14:36:00.000Z",
+          "wordCount": 589,
+          "title": "ALAS2KERNEL-5.10-2026-141 (important): kernel",
           "imageUrl": null
         },
         {
@@ -1263,16 +1263,6 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-139.html",
-          "author": null,
-          "description": "CVE-2026-123007, CVE-2026-143534, CVE-2026-99362, CVE-2026-99676",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-139.html",
-          "publishedOn": "2026-11-27T19:22:00.000Z",
-          "wordCount": 472,
-          "title": "ALAS2KERNEL-5.4-2026-139 (critical): kernel",
-          "imageUrl": null
-        },
-        {
           "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-140.html",
           "author": null,
           "description": "CVE-2026-123007, CVE-2026-143534, CVE-2026-99362, CVE-2026-99676",
@@ -1280,6 +1270,16 @@
           "publishedOn": "2026-11-27T19:22:00.000Z",
           "wordCount": 476,
           "title": "ALAS2KERNEL-5.10-2026-140 (critical): kernel",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-139.html",
+          "author": null,
+          "description": "CVE-2026-123007, CVE-2026-143534, CVE-2026-99362, CVE-2026-99676",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-139.html",
+          "publishedOn": "2026-11-27T19:22:00.000Z",
+          "wordCount": 472,
+          "title": "ALAS2KERNEL-5.4-2026-139 (critical): kernel",
           "imageUrl": null
         },
         {
@@ -1350,246 +1350,6 @@
           "publishedOn": "2026-11-20T17:34:00.000Z",
           "wordCount": 2380,
           "title": "ALAS2FIREFOX-2026-070 (important): firefox",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2PHP8.2-2026-016.html",
-          "author": null,
-          "description": "CVE-2026-115560, CVE-2026-126714, CVE-2026-127960, CVE-2026-128064, CVE-2026-128090, CVE-2026-129289, CVE-2026-129291, CVE-2026-129292, CVE-2026-129496, CVE-2026-129506, CVE-2026-129538, CVE-2026-15353",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2PHP8.2-2026-016.html",
-          "publishedOn": "2026-11-19T16:05:00.000Z",
-          "wordCount": 892,
-          "title": "ALAS2PHP8.2-2026-016 (critical): php",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2POSTGRESQL14-2026-026.html",
-          "author": null,
-          "description": "CVE-2026-116303, CVE-2026-116304, CVE-2026-116306, CVE-2026-116307, CVE-2026-116308, CVE-2026-116309, CVE-2026-116311, CVE-2026-116314, CVE-2026-116315, CVE-2026-116316, CVE-2026-116317, CVE-2026-116319, CVE-2026-116320, CVE-2026-116321, CVE-2026-116323, CVE-2026-116326, CVE-2026-116327, CVE-2026-116330, CVE-2026-116331, CVE-2026-116332, CVE-2026-116335, CVE-2026-116336, CVE-2026-120139, CVE-2026-120141, CVE-2026-120143, CVE-2026-120145, CVE-2026-120146, CVE-2026-120147, CVE-2026-120148, CVE-2026-120149, CVE-2026-120150, CVE-2026-120151, CVE-2026-120153, CVE-2026-120154, CVE-2026-16237, CVE-2026-16240, CVE-2026-18447, CVE-2026-6460, CVE-2026-6467",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2POSTGRESQL14-2026-026.html",
-          "publishedOn": "2026-11-19T16:05:00.000Z",
-          "wordCount": 2465,
-          "title": "ALAS2POSTGRESQL14-2026-026 (important): postgresql",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-158.html",
-          "author": null,
-          "description": "CVE-2026-78661, CVE-2026-78663, CVE-2026-97045",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-158.html",
-          "publishedOn": "2026-11-19T16:04:00.000Z",
-          "wordCount": 473,
-          "title": "ALAS2ECS-2026-158 (medium): ecs-init",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2LIBREOFFICE-2026-011.html",
-          "author": null,
-          "description": "CVE-2026-104920, CVE-2026-63277",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2LIBREOFFICE-2026-011.html",
-          "publishedOn": "2026-11-19T16:04:00.000Z",
-          "wordCount": 640,
-          "title": "ALAS2LIBREOFFICE-2026-011 (important): libreoffice",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4142.html",
-          "author": null,
-          "description": "CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4142.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 248,
-          "title": "ALAS2-2026-4142 (important): java-11-amazon-corretto",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4133.html",
-          "author": null,
-          "description": "CVE-2026-102635, CVE-2026-105081, CVE-2026-105083, CVE-2026-105398, CVE-2026-105399, CVE-2026-105403, CVE-2026-105404, CVE-2026-105405, CVE-2026-105823, CVE-2026-105825, CVE-2026-105826, CVE-2026-105827, CVE-2026-106565, CVE-2026-106566, CVE-2026-106568, CVE-2026-106570, CVE-2026-106571, CVE-2026-106572, CVE-2026-106573, CVE-2026-106577, CVE-2026-106578, CVE-2026-106579, CVE-2026-106580, CVE-2026-107208, CVE-2026-107210, CVE-2026-109261, CVE-2026-109262, CVE-2026-109263, CVE-2026-109264, CVE-2026-109266, CVE-2026-109269, CVE-2026-109270, CVE-2026-109273, CVE-2026-109275, CVE-2026-109276, CVE-2026-109277, CVE-2026-109278, CVE-2026-109279, CVE-2026-109282, CVE-2026-109964, CVE-2026-116140, CVE-2026-116143, CVE-2026-116144, CVE-2026-116145, CVE-2026-116146, CVE-2026-116148, CVE-2026-116151, CVE-2026-116154, CVE-2026-116155, CVE-2026-116156, CVE-2026-116157, CVE-2026-116159, CVE-2026-116160, CVE-2026-123273, CVE-2026-93586, CVE-2026-93587, CVE-2026-93588",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4133.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 3163,
-          "title": "ALAS2-2026-4133 (medium): ImageMagick",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4145.html",
-          "author": null,
-          "description": "CVE-2026-109908",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4145.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 271,
-          "title": "ALAS2-2026-4145 (important): libfontenc",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4143.html",
-          "author": null,
-          "description": "CVE-2026-109909, CVE-2026-109920",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4143.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 346,
-          "title": "ALAS2-2026-4143 (medium): libXfont2",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4139.html",
-          "author": null,
-          "description": "CVE-2026-78661",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4139.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 271,
-          "title": "ALAS2-2026-4139 (medium): rclone",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4129.html",
-          "author": null,
-          "description": "CVE-2026-125712",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4129.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 270,
-          "title": "ALAS2-2026-4129 (important): gstreamer-plugins-base",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4130.html",
-          "author": null,
-          "description": "CVE-2026-125704",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4130.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 267,
-          "title": "ALAS2-2026-4130 (important): gstreamer1",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4141.html",
-          "author": null,
-          "description": "CVE-2026-118669",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4141.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 291,
-          "title": "ALAS2-2026-4141 (important): python-oauthlib",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4134.html",
-          "author": null,
-          "description": "CVE-2026-115927",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4134.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 320,
-          "title": "ALAS2-2026-4134 (important): python3-tornado",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4144.html",
-          "author": null,
-          "description": "CVE-2026-109909, CVE-2026-109920",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4144.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 346,
-          "title": "ALAS2-2026-4144 (medium): libXfont",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4132.html",
-          "author": null,
-          "description": "CVE-2026-121611, CVE-2026-125703, CVE-2026-125706",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4132.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 411,
-          "title": "ALAS2-2026-4132 (medium): gstreamer1-plugins-bad-free",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4131.html",
-          "author": null,
-          "description": "CVE-2026-125040, CVE-2026-125712",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4131.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 325,
-          "title": "ALAS2-2026-4131 (important): gstreamer1-plugins-base",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4135.html",
-          "author": null,
-          "description": "CVE-2026-115927",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4135.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 320,
-          "title": "ALAS2-2026-4135 (important): python-tornado",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4136.html",
-          "author": null,
-          "description": "CVE-2026-111802",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4136.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 280,
-          "title": "ALAS2-2026-4136 (important): nautilus",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4140.html",
-          "author": null,
-          "description": "CVE-2026-120632, CVE-2026-120633, CVE-2026-120634, CVE-2026-120635, CVE-2026-120636, CVE-2026-120637, CVE-2026-120638, CVE-2026-120639, CVE-2026-120640, CVE-2026-120641, CVE-2026-120642, CVE-2026-120644, CVE-2026-120645, CVE-2026-120647, CVE-2026-120648, CVE-2026-120650",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4140.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 1304,
-          "title": "ALAS2-2026-4140 (important): perl-CGI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4128.html",
-          "author": null,
-          "description": "CVE-2026-1965, CVE-2026-82209",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4128.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 530,
-          "title": "ALAS2-2026-4128 (medium): curl",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4137.html",
-          "author": null,
-          "description": "CVE-2026-111487",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4137.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 226,
-          "title": "ALAS2-2026-4137 (important): qt5-qt3d",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4138.html",
-          "author": null,
-          "description": "CVE-2026-101516, CVE-2026-83374, CVE-2026-83376, CVE-2026-83378, CVE-2026-83380, CVE-2026-83381, CVE-2026-83387, CVE-2026-83395, CVE-2026-83400, CVE-2026-87255, CVE-2026-87290, CVE-2026-87291, CVE-2026-87292, CVE-2026-87293, CVE-2026-87294, CVE-2026-87367, CVE-2026-91332, CVE-2026-91333, CVE-2026-91334, CVE-2026-91335, CVE-2026-91373, CVE-2026-91374, CVE-2026-91375, CVE-2026-91379, CVE-2026-91380, CVE-2026-91381, CVE-2026-91382, CVE-2026-91394, CVE-2026-91395, CVE-2026-91396, CVE-2026-91397, CVE-2026-91398, CVE-2026-91400, CVE-2026-91409, CVE-2026-91410, CVE-2026-91411, CVE-2026-91415, CVE-2026-91417, CVE-2026-91418, CVE-2026-91451, CVE-2026-91452, CVE-2026-91453, CVE-2026-91461, CVE-2026-91462, CVE-2026-91463, CVE-2026-91464, CVE-2026-91487",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4138.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 8472,
-          "title": "ALAS2-2026-4138 (important): java-1.8.0-openjdk",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html",
-          "author": null,
-          "description": "CVE-2026-114939, CVE-2026-114940, CVE-2026-114943, CVE-2026-114944, CVE-2026-114946",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2CORRETTO8-2026-028.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 258,
-          "title": "ALAS2CORRETTO8-2026-028 (important): java-1.8.0-amazon-corretto",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html",
-          "author": null,
-          "description": "CVE-2026-15957, CVE-2026-93599, CVE-2026-93657",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-136.html",
-          "publishedOn": "2026-11-19T16:03:00.000Z",
-          "wordCount": 521,
-          "title": "ALAS2NITRO-ENCLAVES-2026-136 (important): aws-nitro-enclaves-cli",
           "imageUrl": null
         }
       ]
