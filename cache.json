@@ -8,7 +8,7 @@
         {
           "id": "369ef8b1-db5c-4126-973f-664b2756bbe5",
           "author": "UI-Team",
-          "description": "Overview\n\nU7-LR, U6-LR, and U6-Lite now follow the same firmware release cycle as other U7 and U6 access points. Features, improvements, and fixes will roll out across supported models.\n\n\n\n\n\nIntroducing Live Spectrum Monitoring, providing real-time visibility into RF interference across WiFi channels without interrupting client connectivity.  (Requires UniFi Network 11.2 or newer)\n\nImprovements\n\nAdded continuous spectrum statistics reporting from the dedicated scanning radio.\n\nImproved client compatibility with Fast Roaming and WPA3.\n\nImproved channel switching to reduce connectivity interruptions for wireless clients and mesh devices on WiFi 6 access points.\n\nImproved mesh uplink selection and recovery to the preferred uplink.\n\nImproved device adoption speed.\n\nImproved channel scan speed …",
+          "description": "Overview\nU7-LR, U6-LR, and U6-Lite now follow the same firmware release cycle as other U7 and U6 access points. Features, improvements, and fixes will roll out across supported models.\n\n\n\n\n\nIntroducing Live Spectrum Monitoring, providing real-time visibility into RF interference across WiFi channels without interrupting client connectivity.  (Requires UniFi Network 11.2 or newer)\n\nImprovements\n\nAdded continuous spectrum statistics reporting from the dedicated scanning radio.\n\nImproved client compatibility with Fast Roaming and WPA3.\n\nImproved channel switching to reduce connectivity interruptions for wireless clients and mesh devices on WiFi 6 access points.\n\nImproved mesh uplink selection and recovery to the preferred uplink.\n\nImproved device adoption speed.\n\nImproved channel scan speed a…",
           "link": "https://community.ui.com/releases/UniFi-Access-Point-and-Wireless-Bridge-8-9-6/369ef8b1-db5c-4126-973f-664b2756bbe5",
           "publishedOn": "2026-12-25T12:06:36.000Z",
           "wordCount": 8,
@@ -33,26 +33,6 @@
           "publishedOn": "2026-12-05T09:03:20.000Z",
           "wordCount": 8,
           "title": "UniFi Access Point for U6-LR, U6-Lite, U6+ & more 6.7.62",
-          "imageUrl": "https://community.ui.com/images/og-image.png"
-        },
-        {
-          "id": "44e02c8d-6d31-4ea9-9e88-df0195a346c8",
-          "author": "UI-Team",
-          "description": "Improvements\n\nUpdated regulatory settings for Pakistan.\n\nImproved reliability of instant configuration changes.\n\nImproved stability.\n\n\nBugfixes\n\nFixed incorrect 5 GHz channel reporting on mesh access points after uplink channel changes.\n\nFixed access points failing to fall back to wireless meshing after the Ethernet data port was disabled.\n\nFixed channel width dropping to 20 MHz instead of 80 MHz after repeated DFS radar events.\n\nFixed WPA2/WPA3-Enterprise client connectivity issues when Fast Roaming and Dynamic VLANs were enabled.\n\nFixed regulatory settings not being applied correctly to disabled radios.\n\nFixed multicast traffic statistics occasionally showing zero.\n\nFixed missing multicast traffic percentages in airtime statistics.\n\n\nAdditional information\nIf you encounter any issues with this release, please provide us with some details on your setup and include the below information:\n\nAP model(s)\n\nPrevious AP release version\n\nUniFi Network application version",
-          "link": "https://community.ui.com/releases/UniFi-Access-Point-for-U7-LR-8-0-78/44e02c8d-6d31-4ea9-9e88-df0195a346c8",
-          "publishedOn": "2026-12-02T05:47:16.000Z",
-          "wordCount": 8,
-          "title": "UniFi Access Point for U7-LR 8.0.78",
-          "imageUrl": "https://community.ui.com/images/og-image.png"
-        },
-        {
-          "id": "2e9b1243-f6ec-4287-ab47-5f6046d44e9e",
-          "author": "UI-Team",
-          "description": "Overview\nU6 is joining the same software feature track as U7. Going forward, U6 devices will receive the same applicable software features, improvements, and fixes, while hardware-specific capabilities remain dependent on the AP model.\nImprovements\n\nImproved stability.\n\n\nBugfixes\n\nFixed delayed WiFi reconnection for clients after power loss, including IoT devices.\n\nFixed mesh access points occasionally switching away from a working uplink.\n\nFixed U6 Mesh Pro not broadcasting WiFi when connected through its secondary Ethernet port.\n\n\nAdditional information\nINFO: U7-LR, U6-LR, U6+, U6-Lite models support will be added in upcoming releases.\n\n----\n\nIf you encounter any issues with this release, please provide us with some details on your setup and include the below information:\n\nAP model(s)\n\nPrevious AP release version\n\nUniFi Network application version\n\nUniFi Console Support File (as private attachment)\n\nAP Support File (as private attachment)",
-          "link": "https://community.ui.com/releases/UniFi-Access-Point-and-Wireless-Bridge-8-8-16/2e9b1243-f6ec-4287-ab47-5f6046d44e9e",
-          "publishedOn": "2026-12-01T21:03:02.000Z",
-          "wordCount": 8,
-          "title": "UniFi Access Point & Wireless Bridge 8.8.16",
           "imageUrl": "https://community.ui.com/images/og-image.png"
         }
       ]
@@ -343,6 +323,16 @@
           "imageUrl": null
         },
         {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-140.html",
+          "author": null,
+          "description": "CVE-2026-123570, CVE-2026-123608",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-140.html",
+          "publishedOn": "2026-12-17T15:26:00.000Z",
+          "wordCount": 327,
+          "title": "ALAS2NITRO-ENCLAVES-2026-140 (important): aws-nitro-enclaves-cli",
+          "imageUrl": null
+        },
+        {
           "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4232.html",
           "author": null,
           "description": "CVE-2026-144965",
@@ -393,13 +383,13 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-140.html",
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html",
           "author": null,
-          "description": "CVE-2026-123570, CVE-2026-123608",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-140.html",
-          "publishedOn": "2026-12-17T15:26:00.000Z",
-          "wordCount": 327,
-          "title": "ALAS2NITRO-ENCLAVES-2026-140 (important): aws-nitro-enclaves-cli",
+          "description": "CVE-2026-70622",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html",
+          "publishedOn": "2026-12-15T19:46:00.000Z",
+          "wordCount": 290,
+          "title": "ALAS2NITRO-ENCLAVES-2026-139 (medium): aws-nitro-enclaves-cli",
           "imageUrl": null
         },
         {
@@ -483,16 +473,6 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html",
-          "author": null,
-          "description": "CVE-2026-70622",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-139.html",
-          "publishedOn": "2026-12-15T19:46:00.000Z",
-          "wordCount": 290,
-          "title": "ALAS2NITRO-ENCLAVES-2026-139 (medium): aws-nitro-enclaves-cli",
-          "imageUrl": null
-        },
-        {
           "id": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4223.html",
           "author": null,
           "description": "CVE-2026-106165, CVE-2026-121991, CVE-2026-128881, CVE-2026-130807, CVE-2026-130902, CVE-2026-135118, CVE-2026-136280, CVE-2026-137827, CVE-2026-137884, CVE-2026-138782, CVE-2026-138785, CVE-2026-140065, CVE-2026-141404, CVE-2026-58577",
@@ -550,6 +530,26 @@
           "publishedOn": "2026-12-10T01:24:00.000Z",
           "wordCount": 281,
           "title": "ALAS2UNBOUND-1.17-2026-013 (important): unbound",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-161.html",
+          "author": null,
+          "description": "CVE-2026-128085, CVE-2026-128086, CVE-2026-135844",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-161.html",
+          "publishedOn": "2026-12-10T01:22:00.000Z",
+          "wordCount": 483,
+          "title": "ALAS2ECS-2026-161 (medium): containerd",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-162.html",
+          "author": null,
+          "description": "CVE-2026-119101, CVE-2026-135844",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-162.html",
+          "publishedOn": "2026-12-10T01:22:00.000Z",
+          "wordCount": 413,
+          "title": "ALAS2ECS-2026-162 (important): runc",
           "imageUrl": null
         },
         {
@@ -613,23 +613,13 @@
           "imageUrl": null
         },
         {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-161.html",
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html",
           "author": null,
-          "description": "CVE-2026-128085, CVE-2026-128086, CVE-2026-135844",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-161.html",
+          "description": "CVE-2026-139281, CVE-2026-143204, CVE-2026-143466, CVE-2026-143532",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html",
           "publishedOn": "2026-12-10T01:22:00.000Z",
-          "wordCount": 483,
-          "title": "ALAS2ECS-2026-161 (medium): containerd",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-162.html",
-          "author": null,
-          "description": "CVE-2026-119101, CVE-2026-135844",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2ECS-2026-162.html",
-          "publishedOn": "2026-12-10T01:22:00.000Z",
-          "wordCount": 413,
-          "title": "ALAS2ECS-2026-162 (important): runc",
+          "wordCount": 424,
+          "title": "ALAS2KERNEL-5.4-2026-141 (important): kernel",
           "imageUrl": null
         },
         {
@@ -640,16 +630,6 @@
           "publishedOn": "2026-12-10T01:22:00.000Z",
           "wordCount": 8690,
           "title": "ALAS2KERNEL-5.10-2026-142 (important): kernel",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html",
-          "author": null,
-          "description": "CVE-2026-139281, CVE-2026-143204, CVE-2026-143466, CVE-2026-143532",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-141.html",
-          "publishedOn": "2026-12-10T01:22:00.000Z",
-          "wordCount": 424,
-          "title": "ALAS2KERNEL-5.4-2026-141 (important): kernel",
           "imageUrl": null
         },
         {
@@ -670,6 +650,26 @@
           "publishedOn": "2026-12-08T21:04:00.000Z",
           "wordCount": 299,
           "title": "ALAS2KERNEL-5.4-2026-140 (important): kernel",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html",
+          "author": null,
+          "description": "CVE-2026-128085, CVE-2026-128086, CVE-2026-135844",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html",
+          "publishedOn": "2026-12-08T21:03:00.000Z",
+          "wordCount": 483,
+          "title": "ALAS2NITRO-ENCLAVES-2026-137 (medium): containerd",
+          "imageUrl": null
+        },
+        {
+          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html",
+          "author": null,
+          "description": "CVE-2026-119101, CVE-2026-135844",
+          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html",
+          "publishedOn": "2026-12-08T21:03:00.000Z",
+          "wordCount": 413,
+          "title": "ALAS2NITRO-ENCLAVES-2026-138 (important): runc",
           "imageUrl": null
         },
         {
@@ -790,26 +790,6 @@
           "publishedOn": "2026-12-08T21:03:00.000Z",
           "wordCount": 424,
           "title": "ALAS2-2026-4213 (important): dbus",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html",
-          "author": null,
-          "description": "CVE-2026-128085, CVE-2026-128086, CVE-2026-135844",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-137.html",
-          "publishedOn": "2026-12-08T21:03:00.000Z",
-          "wordCount": 483,
-          "title": "ALAS2NITRO-ENCLAVES-2026-137 (medium): containerd",
-          "imageUrl": null
-        },
-        {
-          "id": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html",
-          "author": null,
-          "description": "CVE-2026-119101, CVE-2026-135844",
-          "link": "https://alas.aws.amazon.com/AL2/ALAS2NITRO-ENCLAVES-2026-138.html",
-          "publishedOn": "2026-12-08T21:03:00.000Z",
-          "wordCount": 413,
-          "title": "ALAS2NITRO-ENCLAVES-2026-138 (important): runc",
           "imageUrl": null
         },
         {
